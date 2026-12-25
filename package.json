@@ -1,0 +1,1 @@
+{"engines":{"node":">=22.18"},"license":"MIT","name":"solana-1h-wave2-20261225","private":true,"scripts":{"backtest":"node tools/backtest.ts","start":"node main.ts"},"type":"module","version":"1.0.0"}
